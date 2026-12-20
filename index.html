@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FogRoute — Global Highway Visibility &amp; Fog Risk</title>
+    <meta
+      name="description"
+      content="Check live highway fog risk, visibility, black ice, rain, crosswinds, glare windows, and alternate routes worldwide with FogRoute."
+    />
+    <meta name="theme-color" content="#090D12" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="FogRoute" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- OpenGraph Social Card -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FogRoute" />
+    <meta property="og:title" content="FogRoute — Global Highway Visibility & Fog Risk" />
+    <meta
+      property="og:description"
+      content="Check live highway fog risk, visibility, black ice, rain, crosswinds, glare windows, and alternate routes worldwide with FogRoute."
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FogRoute — Global Highway Visibility & Fog Risk" />
+    <meta
+      name="twitter:description"
+      content="Live fog risk maps, 12-hour departure windows, and road hazard intelligence for highways worldwide."
+    />
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "FogRoute",
+        "applicationCategory": "NavigationApplication",
+        "operatingSystem": "All",
+        "description": "Global highway visibility and fog risk intelligence with live weather hazards, elevation, alternate routes, and optimal departure windows.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#090D12] text-[#F1F5F9] antialiased selection:bg-sky-500/30 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "FogRoute",
+  "description": "Global highway visibility and fog risk intelligence dashboard with live Open-Meteo weather data and interactive dark and satellite route maps.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
